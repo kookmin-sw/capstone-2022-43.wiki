@@ -5,7 +5,7 @@ This documents provide description of HScode python files.
 
 ## HScode
 ### Meaning of HScode
-item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.  
+Item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.  
 #
 ### Code configuration
 * Implement hscode using linked list
@@ -19,8 +19,8 @@ Example
 
 010121 - Live horses(Pure-bred breeding)
 ```
-
-
+* 
+#
 ### How to use
 1. [install python](https://www.python.org/downloads/)
 
