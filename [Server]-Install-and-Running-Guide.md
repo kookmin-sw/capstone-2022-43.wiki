@@ -11,6 +11,7 @@ Go to the [Node.js](https://nodejs.dev/download) Website and Download current Wi
 
 
 ### macOS
+    
     brew install node
 
 ### Linux
@@ -31,11 +32,18 @@ node -v  //v17.8.0
 ```
 
 ## Execute the Server
+
 ```
 git clone -b server-candidate https://github.com/kookmin-sw/capstone-2022-43.git
 cd capstone-2022-43/server
+```
+```
 npm i
+```
+```
 npm run build
+```
+```
 npm start
 ```
 
