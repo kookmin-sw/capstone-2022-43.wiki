@@ -8,7 +8,7 @@ This documents provide description of HScode python files.
 Item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.  
 #
 ### Code configuration
-* Implement HScode using linked list
+* HScode is implemented as a linked list.
 * In HScode, the contents are subdivided for every even number. So, Even-numbered HScode are stored in the linked list.
 ```
 Example
