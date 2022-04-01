@@ -21,13 +21,21 @@ Example
 ```
 * HScode linked list is composed of **hscode_node**, and attributes of **hscode_node** are as follows.
 
-|Atttibute name|Atttibute type|Explanation|
-|---|---|---|
+|### Atttibute name|### Atttibute type|### Description|
+|:---:|:---:|:---:|
 |code|variable|HScode|
 |data|variable|Meaning of HScode|
-|sub|variable|HScode of subcategory|
-|prev|variable|Previous HScode|
-|next|variable|Next HScode|
+|sub|variable|HScode_node of subcategory|
+|prev|variable|Previous HScode_node|
+|next|variable|Next HScode_node|
+|get_code|method|Get HScode|
+|get_data|method|Get meaning of HScode|
+|get_sub|method|Get HScode_node of subcategory|
+|get_prev|method|Get Previous HScode_node|
+|get_next|method|Get Next HScode_node|
+|set_sub|method|set HScode_node of subcategory|
+|set_prev|method|set Previous HScode_node|
+|set_next|method|set Next HScode_node|
 
 #
 ### How to use
