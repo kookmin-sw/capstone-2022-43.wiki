@@ -1,5 +1,11 @@
 # Installation of Server
 
+Here, we explain how to deploy a baetaverse server 
+The following commands must be executed on the computer that will be used as the server.
+
+## Install Node.js
+
+
 ### Windows
 Go to the [Node.js](https://nodejs.dev/download) Website and Download current Windows version.
 
