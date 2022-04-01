@@ -19,7 +19,13 @@ Example
 
 010121 - Live horses(Pure-bred breeding)
 ```
-* 
+* HScode linked list is composed of **hscode_node**, and attributes of **hscode_node** are as follows.
+|Atttibute name|Atttibute type|Explanation|
+|code|variable|HScode|
+|data|variable|Meaning of HScode|
+|sub|variable|HScode of subcategory|
+|prev|variable|Previous HScode|
+|next|variable|Next HScode|
 #
 ### How to use
 1. Install [python](https://www.python.org/downloads/)
@@ -33,4 +39,4 @@ git clone https://github.com/kookmin-sw/capstone-2022-43
 
 
 ### Running time
-* Under about **0.01**seconds
+* Under about **0.01** seconds
