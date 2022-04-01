@@ -49,7 +49,7 @@ Bearer token required
 
 
 **Response**
->```typsecript
+>```typescript
 >interface Response {
 >    name: "test",
 >    decoded: string | JwtPayload
@@ -78,7 +78,7 @@ No token required
 
 
 **Response**
->```typsecript
+>```typescript
 >interface Response {
 >    message: string
 >}
@@ -105,7 +105,7 @@ No token required
 
 
 **Response**
->```typsecript
+>```typescript
 >interface Response {
 >    message: string,
 >    token: string | JwtPayload
@@ -136,7 +136,7 @@ No token required
 
 
 **Response**
->```typsecript
+>```typescript
 >interface Response {
 >    message: string,
 >}
