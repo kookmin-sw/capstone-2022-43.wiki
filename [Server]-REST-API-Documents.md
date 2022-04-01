@@ -51,24 +51,95 @@ Bearer token required
 **Response**
 >```typsecript
 >interface Response {
->    name: "test"
+>    name: "test",
 >    decoded: string | JwtPayload
 >}
 >```
 
+`status: 200 | 401 | 409`
+
 <br>
 
-## `/api/auth/signup` Router
+## POST `/api/auth/signup` Router
 
-temptemp
+body required
 
-
-## `/api/auth/login` Router
-
-temptemp
+No token required
 
 
-## `/api/quote/QuoteRequest` Router
+**Request Body**
+>```typescript
+>interface body {
+>    email: string,
+>    password: string,
+>    name: string
+>}
+>```
 
-temptmep
 
+**Response**
+>```typsecript
+>interface Response {
+>    message: string
+>}
+>```
+
+`status: 200 | 400`
+
+<br>
+
+## POST `/api/auth/login` Router
+
+body required
+
+No token required
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    email: string,
+>    password: string,
+>}
+>```
+
+
+**Response**
+>```typsecript
+>interface Response {
+>    message: string,
+>    token: string | JwtPayload
+>}
+>```
+
+`status: 200 | 400`
+
+<br>
+
+
+## POST `/api/quote/QuoteRequest` Router
+
+
+body required
+
+No token required
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    id: string,
+>    HSCODE: string,
+>    COUNTRY: string
+>}
+>```
+
+
+**Response**
+>```typsecript
+>interface Response {
+>    message: string,
+>}
+>```
+
+`status: 200 | 400`
