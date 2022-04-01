@@ -8,7 +8,8 @@ This documents provide description of HScode python files.
 item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.
 
 ### Code configuration
-* 
+Implement hscode using linked list
+![](https://drive.google.com/file/d/1kKqTtu-zqzpjlA7DP4uprP_yLrKIoDyT/view?usp=sharing)
 
 ### How to use
 1. [install python](https://www.python.org/downloads/)
