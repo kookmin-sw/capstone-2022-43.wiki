@@ -7,11 +7,11 @@ Description of BATAVERSE API Server
 
 | URL | Method | verifyToken | Description |
 | :--- | :---: | :---: | :--- |
-| [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#-router) | GET | No | Simple index page, Response data is "Hello World" |
-| [`/test`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#test-router) | GET | Yes | Test page for Bearer token authorization |
-| [`/api/auth/signup`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#apiauthsignup-router) | POST | No | Create instance to User table |
-| [`/api/auth/login`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#apiauthlogin-router) | POST | No | If email and password are true, respond new token |
-| [`/api/quote/QuoteRequest`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#apiquotequoterequest-router) | POST | No | Create instance to Quote table |
+| [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get--router) | GET | No | Simple index page, Response data is "Hello World" |
+| [`/test`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-test-router) | GET | Yes | Test page for Bearer token authorization |
+| [`/api/auth/signup`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignup-router) | POST | No | Create instance to User table |
+| [`/api/auth/login`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthlogin-router) | POST | No | If email and password are true, respond new token |
+| [`/api/quote/QuoteRequest`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotequoterequest-router) | POST | No | Create instance to Quote table |
 
 <br>
 
