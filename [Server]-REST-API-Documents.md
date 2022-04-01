@@ -11,3 +11,29 @@ Description of BATAVERSE API Server
 | /api/auth/signup | POST | No | Create instance to User table |
 | /api/auth/login | POST | No | If email and password are true, respond new token |
 | /api/quote/QuoteRequest | POST | No | Create instance to Quote table |
+
+
+## / Router
+
+temptemp
+
+
+## /test Router
+
+temptemp
+
+
+## /api/auth/signup Router
+
+temptemp
+
+
+## /api/auth/login Router
+
+temptemp
+
+
+## /api/quote/QuoteRequest
+
+temptmep
+
