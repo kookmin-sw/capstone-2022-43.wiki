@@ -5,15 +5,16 @@ This documents provide description of HScode python files.
 
 ## HScode
 ### Meaning of HScode
-* item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.
+item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.
 
 ### Code configuration
 * 
 
 ### How to use
-* [install python](https://www.python.org/downloads/)
+1. [install python](https://www.python.org/downloads/)
 
-* 
+2. clone project
+
 
 ### Running time
 * Under about **0.01**seconds
