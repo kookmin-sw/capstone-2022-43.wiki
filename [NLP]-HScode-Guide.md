@@ -56,7 +56,7 @@ Example
 git clone https://github.com/kookmin-sw/capstone-2022-43
 ```
 
-3. Enter the cloned project folder and run to the Python code
+3. Enter the cloned project folder and run to the Python file
 ```shell
 cd .../capstone-2022-43/HScode/
 python hscode_request.py [parameter]
