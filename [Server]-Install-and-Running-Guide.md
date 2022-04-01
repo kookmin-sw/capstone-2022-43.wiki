@@ -30,19 +30,28 @@ Check the version
 npm -v  //8.5.5
 node -v  //v17.8.0
 ```
+## Add .env file 
+Add your application configuration to your .env file in the capstone-2022-43/server
+```
+PUBLIC_SUPABASE_URL=YOURSUPABSEPUBLICURL
+PUBLIC_SUPABASE_KEY=YOURSUPABASEPUBLICKEY
+JWT_SECRET=YOURJWTSECRETKEY
+```
 
 ## Execute the Server
-
 ```
 git clone -b server-candidate https://github.com/kookmin-sw/capstone-2022-43.git
 cd capstone-2022-43/server
 ```
+- Install Dependency
 ```
 npm i
 ```
+- Creates a build directory
 ```
 npm run build
 ```
+- Excute Server
 ```
 npm start
 ```
