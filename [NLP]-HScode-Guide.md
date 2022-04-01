@@ -1,5 +1,5 @@
 ## Overview
-This wiki provides a description of HScode.
+This wiki provides a description of HScode python files.
 
 ## HScode
 ### Meaning of HScode
