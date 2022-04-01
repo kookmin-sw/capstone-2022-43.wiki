@@ -1,7 +1,7 @@
 # HScode Guide
 
 ## Overview
-This wiki provides a description of HScode python files.
+This documents provide description of HScode python files.
 
 ## HScode
 ### Meaning of HScode
