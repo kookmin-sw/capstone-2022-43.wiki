@@ -1,6 +1,7 @@
-# BAETAVERSE REST API Documents
+# BAETAVERSE REST API Documentation
 
 Description of BATAVERSE API Server
+
 
 ## Overview
 
@@ -12,6 +13,7 @@ Description of BATAVERSE API Server
 | /api/auth/login | POST | No | If email and password are true, respond new token |
 | /api/quote/QuoteRequest | POST | No | Create instance to Quote table |
 
+<br>
 
 ## / Router
 
