@@ -11,11 +11,12 @@ Go to the [Node.js](https://nodejs.dev/download) Website and Download current Wi
 
 
 ### macOS
-    
-    brew install node
+```sh    
+brew install node
+```
 
 ### Linux
-```
+```sh
 sudo apt-get update
 sudo apt-get install -y build-essential
 sudo apt-get install curl
@@ -26,10 +27,11 @@ sudo apt-get install -y nodejs
 
 Check the version
 ----------
-```java
+```sh
 npm -v  //8.5.5
 node -v  //v17.8.0
 ```
+
 ## Add .env file 
 Add your application configuration to your .env file in the capstone-2022-43/server
 ```
@@ -39,20 +41,23 @@ JWT_SECRET=YOURJWTSECRETKEY
 ```
 
 ## Execute the Server
-```
+```sh
 git clone -b server-candidate https://github.com/kookmin-sw/capstone-2022-43.git
 cd capstone-2022-43/server
 ```
+
 - Install node package Dependency
-```
+```sh
 npm install
 ```
+
 - Build source files
-```
+```sh
 npm run build
 ```
+
 - Excute Server
-```
+```sh
 npm start
 ```
 
