@@ -3,8 +3,7 @@
 Window OS
 ------------
 
-
-    https://nodejs.dev/download 에서 Current의 Window버전 설치
+https://nodejs.dev/download 에서 Current의 Window버전 설치
 
 설치확인
 ----------
