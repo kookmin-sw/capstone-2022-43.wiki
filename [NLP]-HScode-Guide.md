@@ -33,9 +33,19 @@ Example
 |get_sub|method|Get HScode_node of subcategory|
 |get_prev|method|Get Previous HScode_node|
 |get_next|method|Get Next HScode_node|
-|set_sub|method|set HScode_node of subcategory|
-|set_prev|method|set Previous HScode_node|
-|set_next|method|set Next HScode_node|
+|set_sub|method|Set HScode_node of subcategory|
+|set_prev|method|Set Previous HScode_node|
+|set_next|method|Set Next HScode_node|
+
+* HScode linked list has the following attributes.
+
+| Attribute name| Attribute type| Description|
+|:---:|:---:|:---:|
+|root|variable|Starting point of linked list|
+|code_to_data|method|Change the input HScode to meaning of HScode|
+|data_to_code(not implemented)|method|Change the input word to HScode|
+
+* Unimplemented functions will be added after word expansion
 
 #
 ### How to use
