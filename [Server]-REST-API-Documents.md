@@ -15,27 +15,27 @@ Description of BATAVERSE API Server
 
 <br>
 
-## / Router
+## `/` Router
 
 temptemp
 
 
-## /test Router
+## `/test` Router
 
 temptemp
 
 
-## /api/auth/signup Router
+## `/api/auth/signup` Router
 
 temptemp
 
 
-## /api/auth/login Router
+## `/api/auth/login` Router
 
 temptemp
 
 
-## /api/quote/QuoteRequest
+## `/api/quote/QuoteRequest` Router
 
 temptmep
 
