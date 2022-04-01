@@ -10,7 +10,7 @@ item classification code that comprehensively classifies foreign trade transacti
 ### Code configuration
 * Implement hscode using linked list
 * HScode Separated for every even digit
-'''
+```
 Example
 
 01 - Live animals
@@ -18,7 +18,7 @@ Example
 0101 - Live horses
 
 010121 - Live horses(Pure-bred breeding)
-'''
+```
 
 
 ### How to use
