@@ -22,9 +22,14 @@ Example
 * 
 #
 ### How to use
-1. [install python](https://www.python.org/downloads/)
+1. Install [python](https://www.python.org/downloads/)
 
-2. clone project
+2. Clone project
+```shell
+git clone https://github.com/kookmin-sw/capstone-2022-43
+```
+
+3. 
 
 
 ### Running time
