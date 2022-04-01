@@ -21,7 +21,7 @@ Example
 ```
 * HScode linked list is composed of **hscode_node**, and attributes of **hscode_node** are as follows.
 
-| Atttibute name| Atttibute type| Description|
+| Attribute name| Attribute type| Description|
 |:---:|:---:|:---:|
 |code|variable|HScode|
 |data|variable|Meaning of HScode|
