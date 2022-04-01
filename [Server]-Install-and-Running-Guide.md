@@ -43,11 +43,11 @@ JWT_SECRET=YOURJWTSECRETKEY
 git clone -b server-candidate https://github.com/kookmin-sw/capstone-2022-43.git
 cd capstone-2022-43/server
 ```
-- Install Dependency
+- Install node package Dependency
 ```
-npm i
+npm install
 ```
-- Creates a build directory
+- Build source files
 ```
 npm run build
 ```
