@@ -15,9 +15,16 @@ Description of BATAVERSE API Server
 
 <br>
 
-## `/` Router
+## GET `/` Router
 
-temptemp
+No body required
+
+Request Body
+```typescript
+namespace Request {
+    interface body {}
+}
+```
 
 
 ## `/test` Router
