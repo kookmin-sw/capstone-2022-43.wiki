@@ -49,7 +49,7 @@ Example
 
 #
 ### How to use
-1. Install [python](https://www.python.org/downloads/)
+1. Install [python](https://www.python.org/downloads/) (Depending on your computer's OS)
 
 2. Clone project
 ```shell
