@@ -61,7 +61,7 @@ git clone https://github.com/kookmin-sw/capstone-2022-43
 cd .../capstone-2022-43/HScode/
 python hscode_request.py [parameter]
 ```
-###### Parameter can receive HScode from 1 to 6, and word input will be possible later
+Parameter can receive HScode from 1 to 6, and word input will be possible later
 #
 
 ### Running time
