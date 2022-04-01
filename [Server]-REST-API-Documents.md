@@ -19,17 +19,34 @@ Description of BATAVERSE API Server
 
 No body required
 
-Request Body
-```typescript
-namespace Request {
-    interface body {}
-}
-```
 
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```html
+>Hello world!
+>```
+
+<br>
 
 ## `/test` Router
 
-temptemp
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typsecript
+>interface Response {
+>    message: string
+>}
+>```
 
 
 ## `/api/auth/signup` Router
