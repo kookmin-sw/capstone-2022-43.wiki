@@ -1,11 +1,9 @@
-# Welcome to BAETAVERSE (capstone-2022-43) NLP wiki
+# Overview
+This wiki provides a description of HScode.
 
-## Overview
-This Wiki shows how to build HScode related files
-
-## HScode related files
-
-### 
+# HScode
+## Meaning of HScode
+item classification code that comprehensively classifies foreign trade transaction products according to the international unified product classification system.
 
 ### HScode Tree
 
