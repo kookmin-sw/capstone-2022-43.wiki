@@ -21,6 +21,7 @@ Example
 ```
 * HScode linked list is composed of **hscode_node**, and attributes of **hscode_node** are as follows.
 |Atttibute name|Atttibute type|Explanation|
+|---|---|---|
 |code|variable|HScode|
 |data|variable|Meaning of HScode|
 |sub|variable|HScode of subcategory|
