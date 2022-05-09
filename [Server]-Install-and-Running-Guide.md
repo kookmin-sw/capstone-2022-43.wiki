@@ -38,6 +38,7 @@ Add your application configuration to your .env file in the capstone-2022-43/ser
 PUBLIC_SUPABASE_URL=YOURSUPABSEPUBLICURL
 PUBLIC_SUPABASE_KEY=YOURSUPABASEPUBLICKEY
 JWT_SECRET=YOURJWTSECRETKEY
+PORT=YOURPORT
 ```
 
 ## Execute the Server
