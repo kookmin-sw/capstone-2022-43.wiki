@@ -14,7 +14,7 @@ Description of BATAVERSE API Server
 | [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | GET | Yes | Respond HSCode information about parameter {code}, Server works as proxy server |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
-| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request data and be longs goods data |
+| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request and goods data with parameter {ID} |
 
 
 <br>
