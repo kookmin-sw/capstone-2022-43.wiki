@@ -337,38 +337,6 @@ Description of BATAVERSE API Server
 >```
 
 
-**CreatedRequest**
->```typescript
->interface CreatedRequest {
->    "id": number,
->    "trade_type": string,
->    "trade_detail": string,
->    "forwarding_date": number,
->    "departure_country": string,
->    "departure_detail": string,
->    "destination_country": string,
->    "destination_detail": string,
->    "incoterms": string,
->    "closing_date": number,
->    "created_at": number
->}
->```
-
-
-**CreatedGoods**
->```typescript
->interface CreatedGoods {
->    "id": number,
->    "name": string,
->    "price": number,
->    "weight": number,
->    "standard_unit": string,
->    "hscode": string
->    "created_at": number
->}
->```
-
-
 <br>
 
 `"status": 200`
