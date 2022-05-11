@@ -39,7 +39,7 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200`
+`"status": 200`
 
 <br>
 
@@ -75,7 +75,7 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200 | 400`
+`"status": 200 | 400`
 
 <br>
 
@@ -106,7 +106,7 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200 | 400 | 403`
+`"status": 200 | 400 | 403`
 
 <br>
 
@@ -133,7 +133,7 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200 | 401 | 409`
+`"status": 200 | 401 | 409`
 
 <br>
 
@@ -164,7 +164,7 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200 | 202 | 400`
+`"status": 200 | 202 | 400`
 
 <br>
 
@@ -194,7 +194,7 @@ Description of BATAVERSE API Server
 >```
 
 
-**Response**
+**QuoteRequest**
 >```typescript
 >interface QuoteRequest {
 >    "id": number,
@@ -214,4 +214,163 @@ Description of BATAVERSE API Server
 
 <br>
 
-`status: 200 | 202 | 400`
+`"status": 200`
+
+<br>
+
+## POST `/api/requests` Router
+
+
+- [x] Request body
+
+- [x] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    "quoteRequest": QuoteRequest,
+>    "goodsRequests": GoodsRequest[]
+>}
+>```
+
+
+**QuoteRequest**
+>```typescript
+>interface quoteRequest {
+>    "trade_type": string,
+>    "trade_detail": string,
+>    "forwarding_date": number,
+>    "departure_country": string,
+>    "departure_detail": string,
+>    "destination_country": string,
+>    "destination_detail": string,
+>    "incoterms": string,
+>    "closing_date": number
+>}
+>```
+
+
+**GoodsRequest**
+>```typescript
+>interface GoodsRequest {
+>    "name": string,
+>    "price": number,
+>    "weight": number,
+>    "standard_unit": string,
+>    "hscode": string
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "createdRequest": CreatedRequest,
+>    "createdGoods":: CreatedGoods[]
+>}
+>```
+
+
+**CreatedRequest**
+>```typescript
+>interface CreatedRequest {
+>    "id": number,
+>    "trade_type": string,
+>    "trade_detail": string,
+>    "forwarding_date": number,
+>    "departure_country": string,
+>    "departure_detail": string,
+>    "destination_country": string,
+>    "destination_detail": string,
+>    "incoterms": string,
+>    "closing_date": number,
+>    "created_at": number
+>}
+>```
+
+
+**CreatedGoods**
+>```typescript
+>interface CreatedGoods {
+>    "id": number,
+>    "name": string,
+>    "price": number,
+>    "weight": number,
+>    "standard_unit": string,
+>    "hscode": string
+>    "created_at": number
+>}
+>```
+
+
+<br>
+
+`"status": 200`
+
+<br>
+
+## GET `/api/requests/{ID}` Router
+
+
+- [ ] Request body
+
+- [x] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "selectedRequest": CreatedRequest,
+>    "selectedGoods":: CreatedGoods[]
+>}
+>```
+
+
+**CreatedRequest**
+>```typescript
+>interface CreatedRequest {
+>    "id": number,
+>    "trade_type": string,
+>    "trade_detail": string,
+>    "forwarding_date": number,
+>    "departure_country": string,
+>    "departure_detail": string,
+>    "destination_country": string,
+>    "destination_detail": string,
+>    "incoterms": string,
+>    "closing_date": number,
+>    "created_at": number
+>}
+>```
+
+
+**CreatedGoods**
+>```typescript
+>interface CreatedGoods {
+>    "id": number,
+>    "name": string,
+>    "price": number,
+>    "weight": number,
+>    "standard_unit": string,
+>    "hscode": string
+>    "created_at": number
+>}
+>```
+
+
+<br>
+
+`"status": 200`
+
+<br>
