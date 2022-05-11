@@ -21,9 +21,9 @@ Description of BATAVERSE API Server
 
 ## GET `/` Router
 
--[ ] Request body
+- [ ] Request body
 
--[ ] Beare token
+- [ ] Beare token
 
 
 **Request Body**
@@ -39,20 +39,26 @@ Description of BATAVERSE API Server
 
 <br>
 
+`status: 200`
+
+<br>
+
+------------------
+
 ## POST `/api/auth/signup` Router
 
--[x] Request body
+- [x] Request body
 
--[ ] Bearer token
+- [ ] Bearer token
 
 
 **Request Body**
 >```typescript
 >interface body {
->    email: string,
->    password: string,
->    name: string,
->    phone_number: string
+>    "email": string,
+>    "password": string,
+>    "name": string,
+>    "phone_number": string
 >}
 >```
 
@@ -60,12 +66,14 @@ Description of BATAVERSE API Server
 **Response**
 >```typescript
 >interface Response {
->    status: number,
->    message: string,
->    email: string,
->    name: string
+>    "status": number,
+>    "message": string,
+>    "email": string,
+>    "name": string
 >}
 >```
+
+<br>
 
 `status: 200 | 400`
 
@@ -73,16 +81,16 @@ Description of BATAVERSE API Server
 
 ## POST `/api/auth/login` Router
 
--[x] Request body
+- [x] Request body
 
--[ ] Bearer token
+- [ ] Bearer token
 
 
 **Request Body**
 >```typescript
 >interface body {
->    email: string,
->    password: string,
+>    "email": string,
+>    "password": string,
 >}
 >```
 
@@ -90,21 +98,23 @@ Description of BATAVERSE API Server
 **Response**
 >```typescript
 >interface Response {
->    status: number,
->    message: string,
->    token: string
+>    "status": number,
+>    "message": string,
+>    "token": string
 >}
 >```
 
-`status: 200 | 400`
+<br>
+
+`status: 200 | 400 | 403`
 
 <br>
 
 ## GET `/api/auth/token` Router
 
--[ ] Request body
+- [ ] Request body
 
--[x] Bearer token
+- [x] Bearer token
 
 
 **Request Body**
@@ -116,40 +126,92 @@ Description of BATAVERSE API Server
 **Response**
 >```typescript
 >interface Response {
->    status: number,
->    message: string
+>    "status": number,
+>    "message": string
 >}
 >```
+
+<br>
 
 `status: 200 | 401 | 409`
 
 <br>
 
+------------------
 
-## POST `/api/hscode/{CODE}` Router
+## GET `/api/hscode/{CODE}` Router
 
 
--[ ] Request body
+- [ ] Request body
 
--[x] Bearer token
+- [x] Bearer token
 
 
 **Request Body**
 >```typescript
->interface body {
->    status: number,
->    message: string,
->    hscode: string[]
->}
+>interface body {}
 >```
 
 
 **Response**
 >```typescript
 >interface Response {
->    message: string,
+>    "status": number,
+>    "message": string,
+>    "hscode": string[]
 >}
 >```
 
+<br>
+
 `status: 200 | 202 | 400`
 
+<br>
+
+------------------
+
+## GET `/api/requests` Router
+
+
+- [ ] Request body
+
+- [x] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "selectedRequests": QuoteRequest[]
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface QuoteRequest {
+>    "id": number,
+>    "trade_type": string,
+>    "trade_detail": string,
+>    "forwarding_date": number,
+>    "departure_country": string,
+>    "departure_detail": string,
+>    "destination_country": string,
+>    "destination_detail": string,
+>    "incoterms": string,
+>    "closing_date": number,
+>    "created_at": number
+>}
+>```
+
+
+<br>
+
+`status: 200 | 202 | 400`
