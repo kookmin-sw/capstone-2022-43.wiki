@@ -5,21 +5,25 @@ Description of BATAVERSE API Server
 
 ## Overview
 
-| URL | Method | verifyToken | Description |
+| URL | Method | Bearer Token | Description |
 | :--- | :---: | :---: | :--- |
 | [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get--router) | GET | No | Simple index page, Response data is "Hello World" |
-| [`/test`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-test-router) | GET | Yes | Test page for Bearer token authorization |
-| [`/api/auth/signup`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignup-router) | POST | No | Create instance to User table |
-| [`/api/auth/login`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthlogin-router) | POST | No | If email and password are true, respond new token |
-| [`/api/quote/QuoteRequest`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotequoterequest-router) | POST | No | Create instance to Quote table |
+| [`/api/auth/signup`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignup-router) | POST | No | Create instance to OWNER table and Respond created owner email and name |
+| [`/api/auth/login`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthlogin-router) | POST | No | If email and password are true, Respond new token for authorization |
+| [`/api/auth/token`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtoken-router) | GET | Yes | Verify user bearer token and respond status code for token authorization |
+| [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscode{CODE}-router) | GET | Yes | Respond HSCode information about parameter {code}, Server works as proxy server |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
+| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests{ID}-router) | GET | Yes | Respond matched quote request data and be longs goods data |
+
 
 <br>
 
 ## GET `/` Router
 
-No body required
+-[ ] Request body
 
-No token required
+-[ ] Beare token
 
 
 **Request Body**
@@ -35,11 +39,72 @@ No token required
 
 <br>
 
-## GET `/test` Router
+## POST `/api/auth/signup` Router
 
-No body required
+-[x] Request body
 
-Bearer token required
+-[ ] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    email: string,
+>    password: string,
+>    name: string,
+>    phone_number: string
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    status: number,
+>    message: string,
+>    email: string,
+>    name: string
+>}
+>```
+
+`status: 200 | 400`
+
+<br>
+
+## POST `/api/auth/login` Router
+
+-[x] Request body
+
+-[ ] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    email: string,
+>    password: string,
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    status: number,
+>    message: string,
+>    token: string
+>}
+>```
+
+`status: 200 | 400`
+
+<br>
+
+## GET `/api/auth/token` Router
+
+-[ ] Request body
+
+-[x] Bearer token
 
 
 **Request Body**
@@ -51,8 +116,8 @@ Bearer token required
 **Response**
 >```typescript
 >interface Response {
->    name: "test",
->    decoded: string | JwtPayload
+>    status: number,
+>    message: string
 >}
 >```
 
@@ -60,77 +125,21 @@ Bearer token required
 
 <br>
 
-## POST `/api/auth/signup` Router
 
-body required
-
-No token required
+## POST `/api/hscode/{CODE}` Router
 
 
-**Request Body**
->```typescript
->interface body {
->    email: string,
->    password: string,
->    name: string
->}
->```
+-[ ] Request body
 
-
-**Response**
->```typescript
->interface Response {
->    message: string
->}
->```
-
-`status: 200 | 400`
-
-<br>
-
-## POST `/api/auth/login` Router
-
-body required
-
-No token required
+-[x] Bearer token
 
 
 **Request Body**
 >```typescript
 >interface body {
->    email: string,
->    password: string,
->}
->```
-
-
-**Response**
->```typescript
->interface Response {
+>    status: number,
 >    message: string,
->    token: string | JwtPayload
->}
->```
-
-`status: 200 | 400`
-
-<br>
-
-
-## POST `/api/quote/QuoteRequest` Router
-
-
-body required
-
-No token required
-
-
-**Request Body**
->```typescript
->interface body {
->    id: string,
->    HSCODE: string,
->    COUNTRY: string
+>    hscode: string[]
 >}
 >```
 
@@ -142,4 +151,5 @@ No token required
 >}
 >```
 
-`status: 200 | 400`
+`status: 200 | 202 | 400`
+
