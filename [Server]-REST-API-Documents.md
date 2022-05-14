@@ -15,6 +15,13 @@ Description of BATAVERSE API Server
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
 | [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request and goods data with parameter {ID} |
+| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond all quote request | 
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond quotation, that are matched with user token |
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | POST | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
+| [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) |  GET | Yes | Respond matched quotation info, forwarder info, request and good data |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched review data with user token |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | POST | Yes | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
+ 
 
 
 <br>
@@ -342,3 +349,76 @@ Description of BATAVERSE API Server
 `"status": 200`
 
 <br>
+-------------- 내가한거 ---------
+
+## GET `/api/requests/list` Router
+
+**Request Body**
+>```typescript
+>interface Response {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "selectedRequest": CreatedRequest
+>}
+>```
+
+
+<br>
+
+`"status": 200`
+
+<br>
+
+## GET `/api/quotations` Router
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "selectedRequest": CreatedRequest
+>}
+>```
+
+
+
+
+"Quotation": [
+        {
+            >"id": string,
+            >"ocean_freight_price": number,
+            >"inland_freight_price": number,
+            >"total_price": number,
+            >"estimated_time": number,
+            >"created_at": number,
+            >"forwarder": {
+            >    "name": string,
+            >    "phone_number": string,
+            >    "corporation_name": string,
+            >    "corporation_number": string,
+            >},
+            >"requests": {
+            >    "id": number,
+            >    "trade_type": "test00",
+            >    "trade_detail": string,
+            >    "forwarding_date": number,
+            >   "departure_country": string,
+            >    "departure_detail": string,
+            >   "destination_country": string,
+            >    "destination_detail": string,
+            >    "incoterms": string,
+            >    "closing_date": number,
+            >    "created_at": number,
+            >}
+        >},
