@@ -19,7 +19,7 @@ Description of BATAVERSE API Server
 | [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotations-router) | GET | Yes | Respond quotation, that are matched with user token |
 | [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotations-router) | POST | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
 | [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotationsid-router) |  GET | Yes | Respond matched quotation info, forwarder info, request and good data |
-| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirreviews-router) | GET | Yes | Respond matched review data with user token |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apireviews-router) | GET | Yes | Respond matched review data with user token |
 | [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apireviews-router) | POST | Yes | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
  
 
@@ -349,7 +349,7 @@ Description of BATAVERSE API Server
 `"status": 200`
 
 <br>
--------------- 내가한거 ---------
+
 
 ## GET `/api/requests/list` Router
 
@@ -376,7 +376,9 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations` Router
+- [] Request body
 
+- [x] Bearer token
 **Request Body**
 >```typescript
 >interface body {}
@@ -433,7 +435,9 @@ Description of BATAVERSE API Server
 <br>
 
 ## POST `/api/quotations` Router
+- [x] Request body
 
+- [x] Bearer token
 **Request Body**
 >```typescript
 >interface body {
@@ -462,7 +466,9 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations/{id}` Router
+- [] Request body
 
+- [x] Bearer token
 **Request Body**
 >```typescript
 >interface body {}
@@ -485,6 +491,9 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/reviews` Router
+- [] Request body
+
+- [x] Bearer token
 
 **Request Body**
 >```typescript
@@ -547,6 +556,10 @@ Description of BATAVERSE API Server
 >}
 
 ## POST `/api/reviews` Router
+
+- [x] Request body
+
+- [x] Bearer token
 
 **Request Body**
 >```typescript
