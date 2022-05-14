@@ -355,7 +355,7 @@ Description of BATAVERSE API Server
 
 **Request Body**
 >```typescript
->interface Response {}
+>interface body {}
 >```
 
 
@@ -387,39 +387,149 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "selectedRequest": CreatedRequest
+>    "Quotation": Quotation
+>    "selectedGoods":: CreatedGoods[]
 >}
 >```
 
 
+**Qoutation**
+>```typescript
+>"Quotation": [
+>       {
+>            "id": string,
+>            "ocean_freight_price": number,
+>            "inland_freight_price": number,
+>            "total_price": number,
+>            "estimated_time": number,
+>            "created_at": number,
+>            "forwarder": {
+>                "name": string,
+>                "phone_number": string,
+>                "corporation_name": string,
+>                "corporation_number": string,
+>            },
+>            "requests": {
+>                "id": number,
+>                "trade_type": "test00",
+>                "trade_detail": string,
+>                "forwarding_date": number,
+>               "departure_country": string,
+>                "departure_detail": string,
+>               "destination_country": string,
+>                "destination_detail": string,
+>                "incoterms": string,
+>                "closing_date": number,
+>                "created_at": number,
+>            }
+>        }
+>]
+>```
 
-```typescript
-"Quotation": [
-        {
-            >"id": string,
-            >"ocean_freight_price": number,
-            >"inland_freight_price": number,
-            >"total_price": number,
-            >"estimated_time": number,
-            >"created_at": number,
-            >"forwarder": {
-            >    "name": string,
-            >    "phone_number": string,
-            >    "corporation_name": string,
-            >    "corporation_number": string,
-            >},
-            >"requests": {
-            >    "id": number,
-            >    "trade_type": "test00",
-            >    "trade_detail": string,
-            >    "forwarding_date": number,
-            >   "departure_country": string,
-            >    "departure_detail": string,
-            >   "destination_country": string,
-            >    "destination_detail": string,
-            >    "incoterms": string,
-            >    "closing_date": number,
-            >    "created_at": number,
-            >}
-        >},
-```
+<br>
+
+`"status": 200`
+
+<br>
+
+## POST `/api/quotations` Router
+
+**Request Body**
+>```typescript
+>interface body {
+>    "ocean_right_price": number,
+>    "inland_freight_price": number,
+>    "total_price": number,
+>    "estimated_time": number,
+>    "request_id": number
+>}
+>```
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "Quotation": Quotation
+>    "selectedGoods":: CreatedGoods[]
+>}
+>```
+
+<br>
+
+`"status": 200`
+
+<br>
+
+## GET `/api/quotations/{id}` Router
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "Quotation": Quotation
+>    "selectedGoods":: CreatedGoods[]
+>}
+>```
+
+<br>
+
+`"status": 200`
+
+<br>
+
+## GET `/api/reviews` Router
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "Review": Review
+>}
+>```
+
+**Review**
+
+>```typescript
+>"Quotation": [
+>       {
+>            "id": string,
+>            "ocean_freight_price": number,
+>            "inland_freight_price": number,
+>            "total_price": number,
+>            "estimated_time": number,
+>            "created_at": number,
+>            "forwarder": {
+>                "name": string,
+>                "phone_number": string,
+>                "corporation_name": string,
+>                "corporation_number": string,
+>            },
+>            "requests": {
+>                "id": number,
+>                "trade_type": "test00",
+>                "trade_detail": string,
+>                "forwarding_date": number,
+>               "departure_country": string,
+>                "departure_detail": string,
+>               "destination_country": string,
+>                "destination_detail": string,
+>                "incoterms": string,
+>                "closing_date": number,
+>                "created_at": number,
+>            }
+>        }
+>]
+>```
