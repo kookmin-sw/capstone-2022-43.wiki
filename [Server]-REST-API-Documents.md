@@ -580,7 +580,7 @@ Description of BATAVERSE API Server
 >    "status": number,
 >    "message": string,
 >    "Review": Review
->}
+>    }
 >```
 
 <br>
