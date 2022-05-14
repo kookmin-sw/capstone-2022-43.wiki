@@ -376,7 +376,7 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations` Router
-- [] Request body
+- [ ] Request body
 
 - [x] Bearer token
 **Request Body**
@@ -466,7 +466,7 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations/{id}` Router
-- [] Request body
+- [ ] Request body
 
 - [x] Bearer token
 **Request Body**
@@ -491,7 +491,8 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/reviews` Router
-- [] Request body
+
+- [ ] Request body
 
 - [x] Bearer token
 
