@@ -15,7 +15,7 @@ Description of BATAVERSE API Server
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
 | [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request and goods data with parameter {ID} |
-| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond all quote request | 
+| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestlist-router) | GET | Yes | Respond all quote request | 
 | [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond quotation, that are matched with user token |
 | [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | POST | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
 | [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) |  GET | Yes | Respond matched quotation info, forwarder info, request and good data |
@@ -500,161 +500,75 @@ Description of BATAVERSE API Server
 >}
 >```
 
+<br>
+
+`"status": 200`
+
+<br>
+
 **Review**
 
 >```typescript
->"Quotation": [
->       {
->            "id": string,
->            "ocean_freight_price": number,
->            "inland_freight_price": number,
->            "total_price": number,
->            "estimated_time": number,
->            "created_at": number,
+> "Review": [
+>        {
+>            "score": number,
+>            "message": string,
 >            "forwarder": {
 >                "name": string,
->                "phone_number": string,
 >                "corporation_name": string,
->                "corporation_number": string,
+>            },
+>            "owner": {
+>                "name": string,
 >            },
 >            "requests": {
 >                "id": number,
->                "trade_type": "test00",
+>                "trade_type": string,
 >                "trade_detail": string,
 >                "forwarding_date": number,
->               "departure_country": string,
+>                "departure_country": string,
 >                "departure_detail": string,
->               "destination_country": string,
+>                "destination_country": string,
 >                "destination_detail": string,
 >                "incoterms": string,
 >                "closing_date": number,
 >                "created_at": number,
 >            }
+>        },
+>            "quotation": {
+>                "id": number,
+>                "ocean_freight_price": number,
+>                "inland_freight_price": number,
+>                "total_price": number,
+>                "estimated_time": number,
+>                "created_at": number,
+>            }
 >        }
->]
+>    ]
+>}
+
+## POST `/api/reviews` Router
+
+**Request Body**
+>```typescript
+>interface body {
+>    score: number,
+>    message: string,
+>    quotation_id: number,
+>    request_id: number
+>    }
 >```
 
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "Review": Review
+>}
+>```
 
- "Review": [
-        {
-            "score": 5,
-            "message": "dsafdsfsdafsafsadfsadfasdfasdfahsdfoksadfjlkvdnkldavnl;kdvsnq;lkqwenv;lkwqenoprifnweqoivnasdovneioqrngkeqnrgl;kjasdl;kfjaslfjsadlkfjsalkdvnlks;adnv;lkwanelk;erwnl;knadsfl;knsadlk;nv;alksnvl;kdsanv;lksadnvl;",
-            "forwarder": {
-                "name": "testSignUp2\n",
-                "corporation_name": "test"
-            },
-            "owner": {
-                "name": "김현우"
-            },
-            "requests": {
-                "id": 15,
-                "trade_type": "test00",
-                "trade_detail": "test01",
-                "forwarding_date": "2019-04-02T05:10:01",
-                "departure_country": "test02",
-                "departure_detail": "test03",
-                "destination_country": "test04",
-                "destination_detail": "test05",
-                "incoterms": "test06",
-                "closing_date": "2019-04-02T05:13:19",
-                "created_at": "2022-05-10T09:45:00.312907"
-            }
-        },
-        {
-            "score": 5,
-            "message": "dsafdsfsdafsafsadfsadfasdfasdfahsdfoksadfjlkvdnkldavnl;kdvsnq;lkqwenv;lkwqenoprifnweqoivnasdovneioqrngkeqnrgl;kjasdl;kfjaslfjsadlkfjsalkdvnlks;adnv;lkwanelk;erwnl;knadsfl;knsadlk;nv;alksnvl;kdsanv;lksadnvl;",
-            "forwarder": {
-                "name": "testSignUp2\n",
-                "corporation_name": "test"
-            },
-            "owner": {
-                "name": "김현우"
-            },
-            "requests": {
-                "id": 15,
-                "trade_type": "test00",
-                "trade_detail": "test01",
-                "forwarding_date": "2019-04-02T05:10:01",
-                "departure_country": "test02",
-                "departure_detail": "test03",
-                "destination_country": "test04",
-                "destination_detail": "test05",
-                "incoterms": "test06",
-                "closing_date": "2019-04-02T05:13:19",
-                "created_at": "2022-05-10T09:45:00.312907"
-            }
-        },
-        {
-            "score": 5,
-            "message": "dsafdsfsdafsafsadfsadfasdfasdfahsdfoksadfjlkvdnkldavnl;kdvsnq;lkqwenv;lkwqenoprifnweqoivnasdovneioqrngkeqnrgl;kjasdl;kfjaslfjsadlkfjsalkdvnlks;adnv;lkwanelk;erwnl;knadsfl;knsadlk;nv;alksnvl;kdsanv;lksadnvl;",
-            "forwarder": {
-                "name": "testSignUp2\n",
-                "corporation_name": "test"
-            },
-            "owner": {
-                "name": "김현우"
-            },
-            "requests": {
-                "id": 15,
-                "trade_type": "test00",
-                "trade_detail": "test01",
-                "forwarding_date": "2019-04-02T05:10:01",
-                "departure_country": "test02",
-                "departure_detail": "test03",
-                "destination_country": "test04",
-                "destination_detail": "test05",
-                "incoterms": "test06",
-                "closing_date": "2019-04-02T05:13:19",
-                "created_at": "2022-05-10T09:45:00.312907"
-            }
-        },
-        {
-            "score": 5,
-            "message": "dsafdsfsdafsafsadfsadfasdfasdfahsdfoksadfjlkvdnkldavnl;kdvsnq;lkqwenv;lkwqenoprifnweqoivnasdovneioqrngkeqnrgl;kjasdl;kfjaslfjsadlkfjsalkdvnlks;adnv;lkwanelk;erwnl;knadsfl;knsadlk;nv;alksnvl;kdsanv;lksadnvl;",
-            "forwarder": {
-                "name": "testSignUp2\n",
-                "corporation_name": "test"
-            },
-            "owner": {
-                "name": "12341234"
-            },
-            "requests": {
-                "id": 15,
-                "trade_type": "test00",
-                "trade_detail": "test01",
-                "forwarding_date": "2019-04-02T05:10:01",
-                "departure_country": "test02",
-                "departure_detail": "test03",
-                "destination_country": "test04",
-                "destination_detail": "test05",
-                "incoterms": "test06",
-                "closing_date": "2019-04-02T05:13:19",
-                "created_at": "2022-05-10T09:45:00.312907"
-            }
-        },
-        {
-            "score": 5,
-            "message": "dsafdsfsdafsafsadfsadfasdfasdfahsdfoksadfjlkvdnkldavnl;kdvsnq;lkqwenv;lkwqenoprifnweqoivnasdovneioqrngkeqnrgl;kjasdl;kfjaslfjsadlkfjsalkdvnlks;adnv;lkwanelk;erwnl;knadsfl;knsadlk;nv;alksnvl;kdsanv;lksadnvl;",
-            "forwarder": {
-                "name": "testSignUp2\n",
-                "corporation_name": "test"
-            },
-            "owner": {
-                "name": "12341234"
-            },
-            "requests": {
-                "id": 15,
-                "trade_type": "test00",
-                "trade_detail": "test01",
-                "forwarding_date": "2019-04-02T05:10:01",
-                "departure_country": "test02",
-                "departure_detail": "test03",
-                "destination_country": "test04",
-                "destination_detail": "test05",
-                "incoterms": "test06",
-                "closing_date": "2019-04-02T05:13:19",
-                "created_at": "2022-05-10T09:45:00.312907"
-            }
-        }
-    ]
-}
+<br>
+
+`"status": 200`
+
+<br>
