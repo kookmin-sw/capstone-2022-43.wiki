@@ -352,7 +352,9 @@ Description of BATAVERSE API Server
 
 
 ## GET `/api/requests/list` Router
+- [ ] Request body
 
+- [x] Bearer token
 **Request Body**
 >```typescript
 >interface body {}
