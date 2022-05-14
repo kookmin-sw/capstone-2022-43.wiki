@@ -393,7 +393,7 @@ Description of BATAVERSE API Server
 
 
 
-
+```typescript
 "Quotation": [
         {
             >"id": string,
@@ -422,3 +422,4 @@ Description of BATAVERSE API Server
             >    "created_at": number,
             >}
         >},
+```
