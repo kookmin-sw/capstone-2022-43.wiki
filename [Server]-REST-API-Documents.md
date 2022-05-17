@@ -544,8 +544,7 @@ Description of BATAVERSE API Server
 >                "incoterms": string,
 >                "closing_date": number,
 >                "created_at": number,
->            }
->        },
+>            },
 >            "quotation": {
 >                "id": number,
 >                "ocean_freight_price": number,
@@ -556,7 +555,7 @@ Description of BATAVERSE API Server
 >            }
 >        }
 >    ]
->}
+
 
 ## POST `/api/reviews` Router
 
