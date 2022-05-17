@@ -366,7 +366,7 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "selectedRequest": CreatedRequest
+>    "selectedRequests": CreatedRequest
 >}
 >```
 
