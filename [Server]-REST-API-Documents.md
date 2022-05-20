@@ -7,24 +7,24 @@ Description of BATAVERSE API Server
 
 | URL | Method | Bearer Token | Description |
 | :--- | :---: | :---: | :--- |
-| [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get--router) | GET | No | Simple index page, Response data is "Hello World" |
-| [`/api/auth/signup/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupowner-router) | POST | No | Create instance to OWNER table and Respond created owner email and name |
-| [`/api/auth/signup/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupforwarder-router) | POST | No | Create instance to FORWARDER table and Respond created forwarder email and name |
-| [`/api/auth/login/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginowner-router) | POST | No | If email and password are true, Respond new owner token for authorization |
-| [`/api/auth/login/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginforwarder-router) | POST | No | If email and password are true, Respond new forwarder token for authorization |
-| [`/api/auth/token`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtoken-router) | GET | Any | Verify any user bearer token and respond status code for token authorization |
-| [`/api/auth/token/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenowner-router) | GET | Owner | Verify owner user bearer token and respond status code for token authorization |
-| [`/api/auth/token/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenforwarder-router) | GET | Forwarder | Verify forwarder user bearer token and respond status code for token authorization |
-| [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | GET | Any | Respond HSCode information about parameter {code}, Server works as proxy server |
-| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
-| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
-| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request and goods data with parameter {ID} |
-| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestslist-router) | GET | Yes | Respond all quote request | 
-| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotations-router) | GET | Yes | Respond quotation, that are matched with user token |
-| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotations-router) | POST | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
-| [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotationsid-router) |  GET | Yes | Respond matched quotation info, forwarder info, request and good data |
-| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apireviews-router) | GET | Yes | Respond matched review data with user token |
-| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apireviews-router) | POST | Yes | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
+| [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get--router) | **GET** | No | Simple index page, Response data is "Hello World" |
+| [`/api/auth/signup/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupowner-router) | **POST** | No | Create instance to OWNER table and Respond created owner email and name |
+| [`/api/auth/signup/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupforwarder-router) | **POST** | No | Create instance to FORWARDER table and Respond created forwarder email and name |
+| [`/api/auth/login/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginowner-router) | **POST** | No | If email and password are true, Respond new owner token for authorization |
+| [`/api/auth/login/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginforwarder-router) | **POST** | No | If email and password are true, Respond new forwarder token for authorization |
+| [`/api/auth/token`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtoken-router) | **GET** | Any | Verify any user bearer token and respond status code for token authorization |
+| [`/api/auth/token/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenowner-router) | **GET** | Owner | Verify owner user bearer token and respond status code for token authorization |
+| [`/api/auth/token/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenforwarder-router) | **GET** | Forwarder | Verify forwarder user bearer token and respond status code for token authorization |
+| [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | **GET** | Any | Respond HSCode information about parameter {code}, Server works as proxy server |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | **GET** | Yes | Respond quote requests, that are matched with user token |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | **POST** | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
+| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | **GET** | Yes | Respond matched quote request and goods data with parameter {ID} |
+| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestslist-router) | **GET** | Yes | Respond all quote request | 
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotations-router) | **GET** | Yes | Respond quotation, that are matched with user token |
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotations-router) | **POST** | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
+| [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotationsid-router) |  **GET** | Yes | Respond matched quotation info, forwarder info, request and good data |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apireviews-router) | **GET** | Yes | Respond matched review data with user token |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apireviews-router) | **POST** | Yes | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
  
 
 
@@ -749,7 +749,7 @@ Description of BATAVERSE API Server
 
 - [x] Request body
 
-- [x] Bearer Owner token
+- [x] Bearer **Owner** token
 
 **Request Body**
 >```typescript
@@ -766,7 +766,7 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "Review": Review
+>    "Review": Review[]]
 >}
 >```
 
