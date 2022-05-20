@@ -16,15 +16,15 @@ Description of BATAVERSE API Server
 | [`/api/auth/token/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenowner-router) | **GET** | Owner | Verify owner user bearer token and respond status code for token authorization |
 | [`/api/auth/token/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenforwarder-router) | **GET** | Forwarder | Verify forwarder user bearer token and respond status code for token authorization |
 | [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | **GET** | Any | Respond HSCode information about parameter {code}, Server works as proxy server |
-| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | **GET** | Yes | Respond quote requests, that are matched with user token |
-| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | **POST** | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
-| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | **GET** | Yes | Respond matched quote request and goods data with parameter {ID} |
-| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestslist-router) | **GET** | Yes | Respond all quote request | 
-| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotations-router) | **GET** | Yes | Respond quotation, that are matched with user token |
-| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotations-router) | **POST** | Yes | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
-| [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotationsid-router) |  **GET** | Yes | Respond matched quotation info, forwarder info, request and good data |
-| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apireviews-router) | **GET** | Yes | Respond matched review data with user token |
-| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apireviews-router) | **POST** | Yes | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | **GET** | Owner | Respond quote requests, that are matched with user token |
+| [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | **POST** | Owner | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
+| [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | **GET** | Owner | Respond matched quote request and goods data with parameter {ID} |
+| [`/api/requests/list`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestslist-router) | **GET** | Forwarder | Respond all quote request | 
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotations-router) | **GET** | Forwarder | Respond quotation, that are matched with user token |
+| [`/api/quotations/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiquotations-router) | **POST** | Forwarder | Create instances to QUOTATION table, After then respond forwarder information, request and goods data |
+| [`/api/quotations/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiquotationsid-router) |  **GET** | Any | Respond matched quotation info, forwarder info, request and good data |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apireviews-router) | **GET** | Any | Respond matched review data with user token |
+| [`/api/reviews/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apireviews-router) | **POST** | Owner | Create instances to REVIEW table, After then respond forwarder info, owner info, request info and quotation info |
  
 
 
