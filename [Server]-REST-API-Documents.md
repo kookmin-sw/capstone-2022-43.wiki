@@ -8,10 +8,14 @@ Description of BATAVERSE API Server
 | URL | Method | Bearer Token | Description |
 | :--- | :---: | :---: | :--- |
 | [`/`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get--router) | GET | No | Simple index page, Response data is "Hello World" |
-| [`/api/auth/signup`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignup-router) | POST | No | Create instance to OWNER table and Respond created owner email and name |
-| [`/api/auth/login`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthlogin-router) | POST | No | If email and password are true, Respond new token for authorization |
-| [`/api/auth/token`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtoken-router) | GET | Yes | Verify user bearer token and respond status code for token authorization |
-| [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | GET | Yes | Respond HSCode information about parameter {code}, Server works as proxy server |
+| [`/api/auth/signup/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupowner-router) | POST | No | Create instance to OWNER table and Respond created owner email and name |
+| [`/api/auth/signup/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthsignupforwarder-router) | POST | No | Create instance to FORWARDER table and Respond created forwarder email and name |
+| [`/api/auth/login/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginowner-router) | POST | No | If email and password are true, Respond new owner token for authorization |
+| [`/api/auth/login/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apiauthloginforwarder-router) | POST | No | If email and password are true, Respond new forwarder token for authorization |
+| [`/api/auth/token`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtoken-router) | GET | Any | Verify any user bearer token and respond status code for token authorization |
+| [`/api/auth/token/owner`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenowner-router) | GET | Owner | Verify owner user bearer token and respond status code for token authorization |
+| [`/api/auth/token/forwarder`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apiauthtokenforwarder-router) | GET | Forwarder | Verify forwarder user bearer token and respond status code for token authorization |
+| [`/api/hscode/{CODE}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apihscodecode-router) | GET | Any | Respond HSCode information about parameter {code}, Server works as proxy server |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequests-router) | GET | Yes | Respond quote requests, that are matched with user token |
 | [`/api/requests`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#post-apirequests-router) | POST | Yes | Create instances to REQUESTS and GOODS table, After then respond created quote request and goods data |
 | [`/api/requests/{ID}`](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents#get-apirequestsid-router) | GET | Yes | Respond matched quote request and goods data with parameter {ID} |
@@ -30,7 +34,7 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [ ] Beare token
+- [ ] Bearer token
 
 
 **Request Body**
@@ -52,7 +56,7 @@ Description of BATAVERSE API Server
 
 ------------------
 
-## POST `/api/auth/signup` Router
+## POST `/api/auth/signup/owner` Router
 
 - [x] Request body
 
@@ -86,7 +90,74 @@ Description of BATAVERSE API Server
 
 <br>
 
-## POST `/api/auth/login` Router
+## POST `/api/auth/signup/forwarder` Router
+
+- [x] Request body
+
+- [ ] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    "email": string,
+>    "password": string,
+>    "name": string,
+>    "phone_number": string
+>    "corporation_name": string
+>    "corporation_number": string
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "email": string,
+>    "name": string
+>}
+>```
+
+<br>
+
+`"status": 200 | 400`
+
+<br>
+
+## POST `/api/auth/login/owner` Router
+
+- [x] Request body
+
+- [ ] Bearer token
+
+
+**Request Body**
+>```typescript
+>interface body {
+>    "email": string,
+>    "password": string,
+>}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "token": string
+>}
+>```
+
+<br>
+
+`"status": 200 | 400 | 403`
+
+<br>
+
+## POST `/api/auth/login/forwarder` Router
 
 - [x] Request body
 
@@ -121,7 +192,61 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Any** token
+
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string
+>}
+>```
+
+<br>
+
+`"status": 200 | 401 | 409`
+
+<br>
+
+## GET `/api/auth/token/owner` Router
+
+- [ ] Request body
+
+- [x] Bearer **Owner** token
+
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string
+>}
+>```
+
+<br>
+
+`"status": 200 | 401 | 409`
+
+<br>
+
+## GET `/api/auth/token/forwarder` Router
+
+- [ ] Request body
+
+- [x] Bearer **Forwarder** token
 
 
 **Request Body**
@@ -151,7 +276,7 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Any** token
 
 
 **Request Body**
@@ -182,7 +307,7 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Owner** token
 
 
 **Request Body**
@@ -196,14 +321,14 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "selectedRequests": QuoteRequest[]
+>    "selectedRequests": Request[]
 >}
 >```
 
 
 **QuoteRequest**
 >```typescript
->interface QuoteRequest {
+>interface Request {
 >    "id": number,
 >    "trade_type": string,
 >    "trade_detail": string,
@@ -230,21 +355,21 @@ Description of BATAVERSE API Server
 
 - [x] Request body
 
-- [x] Bearer token
+- [x] Bearer **Owner** token
 
 
 **Request Body**
 >```typescript
 >interface body {
->    "quoteRequest": QuoteRequest,
->    "goodsRequests": GoodsRequest[]
+>    "quoteRequest": ReqRequest,
+>    "goodsRequests": ReqGoods[]
 >}
 >```
 
 
 **QuoteRequest**
 >```typescript
->interface quoteRequest {
+>interface ReqRequest {
 >    "trade_type": string,
 >    "trade_detail": string,
 >    "forwarding_date": number,
@@ -260,7 +385,7 @@ Description of BATAVERSE API Server
 
 **GoodsRequest**
 >```typescript
->interface GoodsRequest {
+>interface ReqGoods {
 >    "name": string,
 >    "price": number,
 >    "weight": number,
@@ -275,15 +400,15 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "createdRequest": CreatedRequest,
->    "createdGoods":: CreatedGoods[]
+>    "createdRequest": Request,
+>    "createdGoods": Goods[]
 >}
 >```
 
 
 **CreatedRequest**
 >```typescript
->interface CreatedRequest {
+>interface Request {
 >    "id": number,
 >    "trade_type": string,
 >    "trade_detail": string,
@@ -301,7 +426,7 @@ Description of BATAVERSE API Server
 
 **CreatedGoods**
 >```typescript
->interface CreatedGoods {
+>interface Goods {
 >    "id": number,
 >    "name": string,
 >    "price": number,
@@ -324,7 +449,7 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Owner** token
 
 
 **Request Body**
@@ -338,8 +463,64 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "selectedRequest": CreatedRequest,
->    "selectedGoods":: CreatedGoods[]
+>    "selectedRequest": Request,
+>    "selectedGoods": Goods[]
+>}
+>```
+
+
+<br>
+
+`"status": 200`
+
+<br>
+
+## GET `/api/requests/{ID}/quotations` Router
+
+
+- [ ] Request body
+
+- [x] Bearer **Owner** token
+
+
+**Request Body**
+>```typescript
+>interface body {}
+>```
+
+
+**Response**
+>```typescript
+>interface Response {
+>    "status": number,
+>    "message": string,
+>    "Quotation": Quotation[],
+>    "selectedGoods": Goods[]
+>}
+>```
+
+
+**Quotation**
+>```typescript
+>interface Quotation {
+>    "id": number,
+>    "ocean_freight_price": number,
+>    "inland_freight_price": number,
+>    "total_price": number,
+>    "total_price": number,
+>    "estimated_time": number
+>    "created_at": number
+>    "forwarder": Forwarder,
+>}
+>```
+
+
+>```typescript
+>interface Forwarder {
+>    "name": string,
+>    "phone_number": string,
+>    "corporation_name": string,
+>    "corporation_number": string,
 >}
 >```
 
@@ -352,9 +533,12 @@ Description of BATAVERSE API Server
 
 
 ## GET `/api/requests/list` Router
+
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Forwarder** token
+
+
 **Request Body**
 >```typescript
 >interface body {}
@@ -366,7 +550,7 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "selectedRequests": CreatedRequest
+>    "selectedRequests": Request[]
 >}
 >```
 
@@ -378,9 +562,11 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations` Router
+
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Forwarder** token
+
 **Request Body**
 >```typescript
 >interface body {}
@@ -391,43 +577,41 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "Quotation": Quotation
->    "selectedGoods":: CreatedGoods[]
+>    "Quotation": Quotation[]
+>    "selectedGoods": Goods[]
 >}
 >```
 
 
 **Qoutation**
 >```typescript
->"Quotation": [
->       {
->            "id": string,
->            "ocean_freight_price": number,
->            "inland_freight_price": number,
->            "total_price": number,
->            "estimated_time": number,
->            "created_at": number,
->            "forwarder": {
->                "name": string,
->                "phone_number": string,
->                "corporation_name": string,
->                "corporation_number": string,
->            },
->            "requests": {
->                "id": number,
->                "trade_type": "test00",
->                "trade_detail": string,
->                "forwarding_date": number,
->               "departure_country": string,
->                "departure_detail": string,
->               "destination_country": string,
->                "destination_detail": string,
->                "incoterms": string,
->                "closing_date": number,
->                "created_at": number,
->            }
->        }
->]
+>interface Quotation {
+>    "id": string,
+>    "ocean_freight_price": number,
+>    "inland_freight_price": number,
+>    "total_price": number,
+>    "estimated_time": number,
+>    "created_at": number,
+>    "forwarder": {
+>        "name": string,
+>        "phone_number": string,
+>        "corporation_name": string,
+>        "corporation_number": string,
+>    },
+>    "requests": {
+>        "id": number,
+>        "trade_type": "test00",
+>        "trade_detail": string,
+>        "forwarding_date": number,
+>        "departure_country": string,
+>        "departure_detail": string,
+>        "destination_country": string,
+>        "destination_detail": string,
+>        "incoterms": string,
+>        "closing_date": number,
+>        "created_at": number,
+>    }
+>}
 >```
 
 <br>
@@ -437,9 +621,12 @@ Description of BATAVERSE API Server
 <br>
 
 ## POST `/api/quotations` Router
+
 - [x] Request body
 
-- [x] Bearer token
+- [x] Bearer **Forwarder** token
+
+
 **Request Body**
 >```typescript
 >interface body {
@@ -456,8 +643,8 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "Quotation": Quotation
->    "selectedGoods":: CreatedGoods[]
+>    "Quotation": Quotation[]
+>    "selectedGoods": Goods[]
 >}
 >```
 
@@ -468,9 +655,11 @@ Description of BATAVERSE API Server
 <br>
 
 ## GET `/api/quotations/{id}` Router
+
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Any** token
+
 **Request Body**
 >```typescript
 >interface body {}
@@ -481,8 +670,8 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "Quotation": Quotation
->    "selectedGoods":: CreatedGoods[]
+>    "Quotation": Quotation[]
+>    "selectedGoods": Goods[]
 >}
 >```
 
@@ -496,7 +685,7 @@ Description of BATAVERSE API Server
 
 - [ ] Request body
 
-- [x] Bearer token
+- [x] Bearer **Any** token
 
 **Request Body**
 >```typescript
@@ -508,7 +697,8 @@ Description of BATAVERSE API Server
 >interface Response {
 >    "status": number,
 >    "message": string,
->    "Review": Review
+>    "Review": Review[]
+>    "selectedGoods": []
 >}
 >```
 
@@ -521,47 +711,45 @@ Description of BATAVERSE API Server
 **Review**
 
 >```typescript
-> "Review": [
->        {
->            "score": number,
->            "message": string,
->            "forwarder": {
->                "name": string,
->                "corporation_name": string,
->            },
->            "owner": {
->                "name": string,
->            },
->            "requests": {
->                "id": number,
->                "trade_type": string,
->                "trade_detail": string,
->                "forwarding_date": number,
->                "departure_country": string,
->                "departure_detail": string,
->                "destination_country": string,
->                "destination_detail": string,
->                "incoterms": string,
->                "closing_date": number,
->                "created_at": number,
->            },
->            "quotation": {
->                "id": number,
->                "ocean_freight_price": number,
->                "inland_freight_price": number,
->                "total_price": number,
->                "estimated_time": number,
->                "created_at": number,
->            }
->        }
->    ]
+>interface Review: {
+>    "score": number,
+>    "message": string,
+>    "forwarder": {
+>        "name": string,
+>        "corporation_name": string,
+>    },
+>    "owner": {
+>        "name": string,
+>    },
+>    "requests": {
+>        "id": number,
+>        "trade_type": string,
+>        "trade_detail": string,
+>        "forwarding_date": number,
+>        "departure_country": string,
+>        "departure_detail": string,
+>        "destination_country": string,
+>        "destination_detail": string,
+>        "incoterms": string,
+>        "closing_date": number,
+>        "created_at": number,
+>    },
+>    "quotation": {
+>        "id": number,
+>        "ocean_freight_price": number,
+>        "inland_freight_price": number,
+>        "total_price": number,
+>        "estimated_time": number,
+>        "created_at": number,
+>    }
+>}
 
 
 ## POST `/api/reviews` Router
 
 - [x] Request body
 
-- [x] Bearer token
+- [x] Bearer Owner token
 
 **Request Body**
 >```typescript
@@ -570,7 +758,7 @@ Description of BATAVERSE API Server
 >    message: string,
 >    quotation_id: number,
 >    request_id: number
->    }
+>}
 >```
 
 **Response**
@@ -579,7 +767,7 @@ Description of BATAVERSE API Server
 >    "status": number,
 >    "message": string,
 >    "Review": Review
->    }
+>}
 >```
 
 <br>
