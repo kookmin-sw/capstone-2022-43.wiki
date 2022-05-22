@@ -75,6 +75,7 @@ npm install
 - Build source files
 ```sh
 # Build typescript files using tsx
+# Create javascript files in 'dist' directory
 npm run build
 ```
 
@@ -92,7 +93,7 @@ Ctrl+C # Stop server
 - Start with nodemon package (_For development_)
 
 ```sh
-npm start
+npm run dev
 
 Ctrl+C # Stop server
 ```
