@@ -11,7 +11,18 @@ The following commands must be executed on the computer that will be used as the
 
 # Using Docker
 
-temp
+## Download Dockerfile
+
+Download Dockerfile from [here](https://github.com/kookmin-sw/capstone-2022-43/blob/master/Dockerfile)
+
+or
+
+Clone BAETAVERSE project
+```sh
+# In your work directory
+git clone https://github.com/kookmin-sw/capstone-2022-43.git
+cd ./capstone-2022-43
+```
 
 # Install and Run server on Local machine
 
