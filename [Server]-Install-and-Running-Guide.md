@@ -35,8 +35,8 @@ sudo apt-get install -y nodejs
 ```
 
 
-Check the NPM (Node Package manager) and node.js version
-----------
+### Check the NPM (Node Package manager) and node.js version
+---
 ```sh
 npm -v  //8.5.5
 node -v  //v17.8.0
@@ -67,6 +67,7 @@ MYSQL_SERVER_USER=_your_database_access_user_name_
 MYSQL_SERVER_PASSWORD=_your_database_access_user_password_
 MYSQL_SERVER_DATABASE=_your_database_name_
 ```
+
 
 # Build and Run server
 
@@ -133,11 +134,21 @@ We recommend to use PM2
 ```sh
 # See logs in terminal
 pm2 log
+```
+
+example image
+<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169697396-205d1c8c-4660-4175-9a16-3d87ec7e46e7.png">
 
 
+```sh
 # Trace logs with process information (ex. Memory usage, Heap size etc)
 pm2 monit
 ```
+
+example image
+<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169697452-1971b4bf-cae4-4693-b612-0da7b020ab63.png">
+
+
 
 PM2 also offer real time server logs on their websites
 
