@@ -136,7 +136,7 @@ We recommend to use PM2
 pm2 log
 ```
 
-* example image
+example image
 <img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698634-935318fe-59ae-456f-aa3c-f9bef6cd680e.png">
 
 
