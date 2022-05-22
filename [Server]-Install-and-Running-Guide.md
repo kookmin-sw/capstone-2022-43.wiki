@@ -7,7 +7,7 @@ The following commands must be executed on the computer that will be used as the
 
 * [Install and Run on Local machine](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Install-and-Run-server-on-Local-machine)
 
-# [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
+* [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
 
 # Using Docker
 
