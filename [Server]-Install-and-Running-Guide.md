@@ -137,7 +137,8 @@ pm2 log
 ```
 
 example image
-<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698190-f8e74860-0f30-44c1-af81-a31d448dac3e.png">
+<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698318-f46fe227-0832-4876-92e4-ce00c8d95110.png">
+
 
 
 
