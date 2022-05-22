@@ -35,29 +35,37 @@ sudo apt-get install -y nodejs
 ```
 
 
-Check the version
+Check the NPM (Node Package manager) and node.js version
 ----------
 ```sh
 npm -v  //8.5.5
 node -v  //v17.8.0
 ```
 
+## Install BAETAVERSE project
+
+```sh
+# In your work directory
+git clone https://github.com/kookmin-sw/capstone-2022-43.git
+cd ./capstone-2022-43/server
+```
+
+
 ## Add .env file 
 Add your application configuration to your .env file in the capstone-2022-43/server
 ```
-PUBLIC_SUPABASE_URL=YOURSUPABSEPUBLICURL
-PUBLIC_SUPABASE_KEY=YOURSUPABASEPUBLICKEY
-JWT_SECRET=YOURJWTSECRETKEY
-PORT=YOURPORT
-JWT_OWNER_SECRET=YOURJWTOWNERSECRETKEY
-JWT_FORWARDER_SECRET=YOURJWTFORWARDERSECRETKEY
+PORT=_your_port_number_
+JWT_OWNER_SECRET=_your_jwt_owner_secret_key_
+JWT_FORWARDER_SECRET=_your_jwt_forwarder_secret_key_
+HSCODE_SERVER_HOST=_your_hscode_server_host_url_
+MYSQL_SERVER_HOST=_your_database_server_host_
+MYSQL_SERVER_PORT=_your_database_server_port_numaber_
+MYSQL_SERVER_USER=_your_database_access_user_name_
+MYSQL_SERVER_PASSWORD=_your_database_access_user_password_
+MYSQL_SERVER_DATABASE=_your_database_name_
 ```
 
-## Execute the Server
-```sh
-git clone -b server-candidate https://github.com/kookmin-sw/capstone-2022-43.git
-cd capstone-2022-43/server
-```
+## Build the Server source codes
 
 - Install node package Dependency
 ```sh
@@ -66,12 +74,39 @@ npm install
 
 - Build source files
 ```sh
+# Build typescript files using tsx
 npm run build
 ```
 
-- Excute Server
+## Execute Server
+
+- Start with standard node command (Not recommend)
+
 ```sh
-npm start
+npm start Ctrl+C # Stop server
 ```
 
+
+- Start with nodemon package (For development)
+
+```sh
+npm start
+Ctrl+C # Stop server
+```
+
+
+- Start with PM2 (Recommend)
+```sh
+npm install -g pm2
+npm run deploy
+```
+
+
+## Monitoring server log (PM2)
+
+```sh
+
+```
+
+https://pm2.io/docs/plus/overview/
 
