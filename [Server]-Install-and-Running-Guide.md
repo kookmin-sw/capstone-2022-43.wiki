@@ -136,10 +136,8 @@ We recommend to use PM2
 pm2 log
 ```
 
-example image
-<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698318-f46fe227-0832-4876-92e4-ce00c8d95110.png">
-
-
+* example image
+<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698634-935318fe-59ae-456f-aa3c-f9bef6cd680e.png">
 
 
 ```sh
@@ -148,8 +146,7 @@ pm2 monit
 ```
 
 example image
-<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169697452-1971b4bf-cae4-4693-b612-0da7b020ab63.png">
-
+<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698532-9e873278-7b41-479b-a1c7-a8523945b37b.png">
 
 
 PM2 also offer real time server logs on their websites
