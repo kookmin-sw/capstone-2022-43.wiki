@@ -149,9 +149,9 @@ pm2 monit
 ```
 
 example image
-<img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698532-9e873278-7b41-479b-a1c7-a8523945b37b.png">
+<img width="1093" alt="image" src="https://user-images.githubusercontent.com/31983961/169698765-f217c93b-ad30-46c1-87fb-81cb5f8cd9a1.png">
 
-<br>
+<br><br>
 
 PM2 also offer real time server logs on their websites
 
