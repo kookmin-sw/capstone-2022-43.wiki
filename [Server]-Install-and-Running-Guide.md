@@ -46,13 +46,16 @@ node -v  //v17.8.0
 
 ```sh
 # In your work directory
+
 git clone https://github.com/kookmin-sw/capstone-2022-43.git
 cd ./capstone-2022-43/server
 ```
 
 
 ## Add .env file 
+
 Add your application configuration to your .env file in the capstone-2022-43/server
+
 ```
 PORT=_your_port_number_
 JWT_OWNER_SECRET=_your_jwt_owner_secret_key_
@@ -65,10 +68,16 @@ MYSQL_SERVER_PASSWORD=_your_database_access_user_password_
 MYSQL_SERVER_DATABASE=_your_database_name_
 ```
 
+# Build and Run server
+
 ## Build the Server source codes
 
 - Install node package Dependency
+
 ```sh
+# For local machine
+# Unnecessary process If you use docker image
+
 npm install
 ```
 
@@ -76,6 +85,7 @@ npm install
 ```sh
 # Build typescript files using tsx
 # Create javascript files in 'dist' directory
+
 npm run build
 ```
 
@@ -93,6 +103,9 @@ Ctrl+C # Stop server
 - Start with nodemon package (_For development_)
 
 ```sh
+# Unnecessary build process
+# Run directly with typescript files
+
 npm run dev
 
 Ctrl+C # Stop server
@@ -104,14 +117,29 @@ Ctrl+C # Stop server
 npm install -g pm2
 
 npm run deploy
+
+pm2 stop server # Stop server
 ```
 
 
-## Monitoring server log (PM2)
+## Monitoring server log
+
+Server logs save in _**logs**_ directory as a file about one day
+
+If you want to know server logs about real time
+We recommend to use PM2
 
 ```sh
+# Trace logs in terminal
 
+pm2 log
+
+
+# Trace logs with process information (ex. Memory usage, Heap size etc)
+
+pm2 monit
 ```
 
-https://pm2.io/docs/plus/overview/
+PM2 also offer real time server logs on their websites
+You can see about PM2 on [pm2.io](https://pm2.io/docs/plus/overview/)
 
