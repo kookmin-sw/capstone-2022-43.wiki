@@ -45,7 +45,10 @@ docker build -t <your docker image name> .
 
 ```sh
 docker images
-docker run -dit -p 80:<YOUR SERVER PORT NUMBER> --name <YOUR DOCKER CONTAINER NAME> <YOUR DOCKER IMAGE NAME>
+docker run -dit \
+           -p <YOUR ACCESS SERVER PORT NUMBER>:<YOUR SERVER PORT NUMBER IN CONTAINER> \
+           --name <YOUR DOCKER CONTAINER NAME>
+           <YOUR DOCKER IMAGE NAME>
 ```
 
 ## Execute docker container
