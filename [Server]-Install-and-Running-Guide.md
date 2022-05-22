@@ -77,7 +77,7 @@ MYSQL_SERVER_DATABASE=_your_database_name_
 ```
 
 
-If you done previous process
+If you done previous processes
 
 Go on [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
 
