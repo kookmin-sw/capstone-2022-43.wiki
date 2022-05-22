@@ -83,7 +83,9 @@ npm run build
 - Start with standard node command (Not recommend)
 
 ```sh
-npm start Ctrl+C # Stop server
+npm start
+
+Ctrl+C # Stop server
 ```
 
 
@@ -91,6 +93,7 @@ npm start Ctrl+C # Stop server
 
 ```sh
 npm start
+
 Ctrl+C # Stop server
 ```
 
@@ -98,6 +101,7 @@ Ctrl+C # Stop server
 - Start with PM2 (Recommend)
 ```sh
 npm install -g pm2
+
 npm run deploy
 ```
 
