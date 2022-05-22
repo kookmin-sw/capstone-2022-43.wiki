@@ -139,6 +139,7 @@ pm2 log
 * example image
 <img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698634-935318fe-59ae-456f-aa3c-f9bef6cd680e.png">
 
+<br>
 
 ```sh
 # Trace logs with process information (ex. Memory usage, Heap size etc)
@@ -148,6 +149,7 @@ pm2 monit
 example image
 <img width="1388" alt="image" src="https://user-images.githubusercontent.com/31983961/169698532-9e873278-7b41-479b-a1c7-a8523945b37b.png">
 
+<br>
 
 PM2 also offer real time server logs on their websites
 
