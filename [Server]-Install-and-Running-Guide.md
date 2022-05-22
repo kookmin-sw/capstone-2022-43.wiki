@@ -3,9 +3,9 @@
 Here, we explain how to deploy a baetaverse server 
 The following commands must be executed on the computer that will be used as the server.
 
-* 1. [Using Docker](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Using-Docker)
+* [Using Docker](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Using-Docker)
 
-* 2. [Install and Run on Local machine](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Install-and-Run-server-on-Local-machine)
+* [Install and Run on Local machine](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Install-and-Run-server-on-Local-machine)
 
 # Using Docker
 
