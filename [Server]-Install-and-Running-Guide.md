@@ -29,6 +29,12 @@ cd ./capstone-2022-43
 ## Build Dockerfile to docker image
 
 ```sh
+# Print simple server guide
+cat README.txt
+```
+
+
+```sh
 # In Dockerfile path
 # Should needs sudo option
 
@@ -39,17 +45,14 @@ docker build -t <your docker image name> .
 
 ```sh
 docker images
-docker run -dit -p 80:<your server port number> --name <your docker container name> <your docker image name>
+docker run -dit -p 80:<YOUR SERVER PORT NUMBER> --name <YOUR DOCKER CONTAINER NAME> <YOUR DOCKER IMAGE NAME>
 ```
 
 ## Execute docker container
 
 ```sh
 docker ps
-docker exec -it <your docker container name> bash
-
-# Print simple server guide
-cat README.txt
+docker exec -it <YOUR DOCKER CONTAINER NAME OR ID> bash
 ```
 
 ## Configure .env file
