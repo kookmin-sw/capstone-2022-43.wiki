@@ -32,7 +32,7 @@ So, Remember the database server information and enter the information when buil
 
 ## Use Another SQL database
 
-The API server uses typeorm and is tailored to the mysql database
+The API server uses **typeorm** and is tailored to the **MySQL** database
 
 However, Other sql databases, which supported by typeorm, can also be used (eg postgreSQL, mariaDB)
 
