@@ -8,13 +8,13 @@ In this section, We explain how to setup your **SQL** database server
 ![배타버스eer](https://user-images.githubusercontent.com/31983961/169705188-637a11ef-93a3-4db0-a829-2b7db471633f.jpg)
 
 
-## Create Tables by DDL script file
+# Create Tables by DDL script file
 
 You can define Tables by executing [sql file](https://github.com/kookmin-sw/capstone-2022-43/blob/master/baetaverseDBquery.sql)
 
 Be careful as data may be **lost** if a table with the same name exists
 
-## Connect to Express server
+# Connect to Express server
 
 Express (API) server have to know your database server informations
 
