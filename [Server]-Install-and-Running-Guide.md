@@ -127,6 +127,7 @@ pm2 stop server # Stop server
 Server logs save in _**logs**_ directory as a file about one day
 
 If you want to know server logs about real time
+
 We recommend to use PM2
 
 ```sh
