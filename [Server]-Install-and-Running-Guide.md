@@ -80,7 +80,7 @@ npm run build
 
 ## Execute Server
 
-- Start with standard node command (Not recommend)
+- Start with standard node command (_Not recommended_)
 
 ```sh
 npm start
@@ -89,7 +89,7 @@ Ctrl+C # Stop server
 ```
 
 
-- Start with nodemon package (For development)
+- Start with nodemon package (_For development_)
 
 ```sh
 npm start
@@ -98,7 +98,7 @@ Ctrl+C # Stop server
 ```
 
 
-- Start with PM2 (Recommend)
+- Start with PM2 (_Recommended_)
 ```sh
 npm install -g pm2
 
