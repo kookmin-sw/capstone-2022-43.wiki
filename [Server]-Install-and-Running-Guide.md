@@ -47,7 +47,7 @@ docker build -t <your docker image name> .
 docker images
 docker run -dit \
            -p <YOUR ACCESS SERVER PORT NUMBER>:<YOUR SERVER PORT NUMBER IN CONTAINER> \
-           --name <YOUR DOCKER CONTAINER NAME>
+           --name <YOUR DOCKER CONTAINER NAME> \
            <YOUR DOCKER IMAGE NAME>
 ```
 
