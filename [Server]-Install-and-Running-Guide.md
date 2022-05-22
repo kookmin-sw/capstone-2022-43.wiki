@@ -11,6 +11,8 @@ The following commands must be executed on the computer that will be used as the
 
 # Using Docker
 
+Docker install guide [(link)](https://docs.docker.com/engine/install/)
+
 ## Download Dockerfile
 
 Download Dockerfile from [here](https://github.com/kookmin-sw/capstone-2022-43/blob/master/Dockerfile)
@@ -23,6 +25,56 @@ Clone BAETAVERSE project
 git clone https://github.com/kookmin-sw/capstone-2022-43.git
 cd ./capstone-2022-43
 ```
+
+## Build Dockerfile to docker image
+
+```sh
+# In Dockerfile path
+# Should needs sudo option
+
+docker build -t <your docker image name> .
+```
+
+## Run docker image
+
+```sh
+docker images
+docker run -dit -p 80:<your server port number> --name <your docker container name> <your docker image name>
+```
+
+## Execute docker container
+
+```sh
+docker ps
+docker exec -it <your docker container name> bash
+
+# Print simple server guide
+cat README.txt
+```
+
+## Configure .env file
+
+```sh
+vi .env
+```
+
+```
+PORT=_your_port_number_
+JWT_OWNER_SECRET=_your_jwt_owner_secret_key_
+JWT_FORWARDER_SECRET=_your_jwt_forwarder_secret_key_
+HSCODE_SERVER_HOST=_your_hscode_server_host_url_
+MYSQL_SERVER_HOST=_your_database_server_host_
+MYSQL_SERVER_PORT=_your_database_server_port_numaber_
+MYSQL_SERVER_USER=_your_database_access_user_name_
+MYSQL_SERVER_PASSWORD=_your_database_access_user_password_
+MYSQL_SERVER_DATABASE=_your_database_name_
+```
+
+
+If you done previous process
+
+Go on [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
+
 
 # Install and Run server on Local machine
 
