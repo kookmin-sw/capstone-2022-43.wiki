@@ -130,13 +130,11 @@ If you want to know server logs about real time
 We recommend to use PM2
 
 ```sh
-# Trace logs in terminal
-
+# See logs in terminal
 pm2 log
 
 
 # Trace logs with process information (ex. Memory usage, Heap size etc)
-
 pm2 monit
 ```
 
