@@ -38,7 +38,6 @@ sudo apt-get install -y nodejs
 
 
 ### Check the NPM (Node Package manager) and node.js version
----
 ```sh
 npm -v  //8.5.5
 node -v  //v17.8.0
