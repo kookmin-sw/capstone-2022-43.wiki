@@ -27,7 +27,7 @@ MYSQL_SERVER_PASSWORD=
 MYSQL_SERVER_DATABASE=
 ```
 
-So, Remember the database server information and enter the information when building the API server
+So, Remember the database server information and enter the information when building the (API server)[https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide]
 
 
 ## Use Another SQL database
