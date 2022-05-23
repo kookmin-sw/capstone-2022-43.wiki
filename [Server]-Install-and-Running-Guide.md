@@ -184,8 +184,13 @@ Ctrl+C # Stop server
 
 - Start with PM2 (_Recommended_)
 ```sh
-npm install -g pm2
+# For local machine
+# Unnecessary process If you use docker image
 
+npm install -g pm2
+```
+
+```sh
 npm run deploy
 
 pm2 stop server # Stop server
