@@ -30,7 +30,7 @@ cd ./capstone-2022-43
 ## Build Dockerfile to docker image
 
 ```sh
-# In Dockerfile path
+# In Dockerfile located path
 # Should needs sudo option
 
 docker build -t <your docker image name> .
