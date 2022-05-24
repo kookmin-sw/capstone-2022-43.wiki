@@ -1,1 +1,29 @@
-Welcome to the capstone-2022-43 wiki!
+# Welcome to the capstone-2022-43 wiki!
+
+* [Mobile Document](#)
+
+* [NLP Document](#)
+
+* [API Server Document](#)
+
+
+## Mobile Document
+
+* [iOS Project Build Guide](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BMobile%5D-iOS-Project-Build-Guide)
+
+
+## NLP Document
+
+* [HScode API Documents](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BNLP%5D-HScode-API-Documents)
+
+* [Install and Running Guide](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BNLP%5D-Install-and-Running-Guide)
+
+## Server Document
+
+* [Install and Running Guide](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide)
+
+* [Database Setup Guide](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Database-Setup-Guide)
+
+* [REST API Documents](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents)
+
+* [REST API OAS](http://baetaverse.kro.kr/api-docs)
