@@ -1,10 +1,10 @@
 # Welcome to the capstone-2022-43 wiki!
 
-* [Mobile Document](#)
+* [Mobile Document](https://github.com/kookmin-sw/capstone-2022-43/wiki/BAETAVERSE-WiKi-Document#mobile-document)
 
-* [NLP Document](#)
+* [NLP Document](https://github.com/kookmin-sw/capstone-2022-43/wiki/BAETAVERSE-WiKi-Document#nlp-document)
 
-* [API Server Document](#)
+* [API Server Document](https://github.com/kookmin-sw/capstone-2022-43/wiki/BAETAVERSE-WiKi-Document#api-server-document)
 
 
 ## Mobile Document
