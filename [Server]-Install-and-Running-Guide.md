@@ -6,7 +6,7 @@ The following commands must be executed on the computer that will be used as the
 
 * [Using Docker](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Using-Docker)
 
-* [Install on Local machine](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Install-and-Run-server-on-Local-machine)
+* [Install on Local machine](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Install-on-Local-machine)
 
 * [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
 
@@ -82,7 +82,7 @@ If you done previous processes
 Go on [Build and Run Server](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-Install-and-Running-Guide#Build-and-Run-Server)
 
 
-# Install and Run server on Local machine
+# Install on Local machine
 
 ## Install node.js
 
