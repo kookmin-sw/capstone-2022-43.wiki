@@ -154,7 +154,7 @@ npm install
 
 - Build source files
 ```sh
-# Build typescript files using tsx
+# Build typescript files using tsc
 # Create javascript files in 'dist' directory
 
 npm run build
