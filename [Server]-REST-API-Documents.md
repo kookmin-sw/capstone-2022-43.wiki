@@ -2,7 +2,7 @@
 
 Description of BATAVERSE API Server
 
-You can also check here, [BAETABERSE-Swagger](http://baetaverse.kro.kr/api-docs)
+You can also check here, [BAETABERSE-Swagger](http://api.baetaverse.com/api-docs)
 
 
 ## Overview
