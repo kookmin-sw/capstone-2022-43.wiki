@@ -15,7 +15,7 @@
 
 * [REST API Documents](https://github.com/kookmin-sw/capstone-2022-43/wiki/%5BServer%5D-REST-API-Documents)
 
-* [REST API OAS](http://baetaverse.kro.kr/api-docs)
+* [REST API OAS](http://rest.baetaverse.com/api-docs)
 
 
 ## NLP Document
